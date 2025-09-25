@@ -1,0 +1,6 @@
+For Navigate
+npx playwright codegen https://rysunintranetrevampwebsitestage.rysun.in:9090/intranet
+
+Foe execution 
+
+npx playwright test tests/Loginnew1.spec.js --headed --browser=chromium
